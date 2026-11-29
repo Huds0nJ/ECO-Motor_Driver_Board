@@ -469,7 +469,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -670,7 +670,7 @@
         "uuid": "0b5f6aad-f366-4787-a771-33dadcd557d9"
       }
     ],
-    "used_designators": "#PWR1-10,C1-5,D1,J1-2,Q1-7,R1-9,U1-2",
+    "used_designators": "#PWR1-90,C1-63,CN11-16,D1,J1-8,L1,Q1-20,R1-44,U1-5",
     "variants": []
   },
   "sheets": [
