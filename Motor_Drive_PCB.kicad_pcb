@@ -762,7 +762,7 @@
 	(footprint "DRV8301:DCA56_6P35X3P61"
 		(layer "F.Cu")
 		(uuid "3aa4b9e2-e167-47fb-8679-30d38f052566")
-		(at 54.5811 50.5559)
+		(at 75.6719 52.54999)
 		(tags "DRV8301DCAR ")
 		(property "Reference" "U4"
 			(at 0 0 0)
